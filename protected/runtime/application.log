@@ -1,0 +1,110 @@
+2017/06/16 11:56:39 [error] [exception.CDbException] exception 'CDbException' with message 'CDbConnection failed to open the DB connection: SQLSTATE[28000] [1045] Access denied for user 'root'@'192.168.1.109' (using password: NO)' in /home/pmahendro/public_html/batiqa/yii/framework/db/CDbConnection.php:381
+Stack trace:
+#0 /home/pmahendro/public_html/batiqa/yii/framework/db/CDbConnection.php(330): CDbConnection->open()
+#1 /home/pmahendro/public_html/batiqa/yii/framework/db/CDbConnection.php(308): CDbConnection->setActive(true)
+#2 /home/pmahendro/public_html/batiqa/yii/framework/base/CModule.php(387): CDbConnection->init()
+#3 /home/pmahendro/public_html/batiqa/yii/framework/base/CApplication.php(438): CModule->getComponent('db')
+#4 /home/pmahendro/public_html/batiqa/yii/framework/db/ar/CActiveRecord.php(623): CApplication->getDb()
+#5 /home/pmahendro/public_html/batiqa/yii/framework/db/ar/CActiveRecord.php(2309): CActiveRecord->getDbConnection()
+#6 /home/pmahendro/public_html/batiqa/yii/framework/db/ar/CActiveRecord.php(387): CActiveRecordMetaData->__construct(Object(Member))
+#7 /home/pmahendro/public_html/batiqa/protected/models/Member.php(99): CActiveRecord::model('Member')
+#8 /home/pmahendro/public_html/batiqa/protected/controllers/SiteController.php(30): Member::model()
+#9 /home/pmahendro/public_html/batiqa/yii/framework/web/actions/CInlineAction.php(49): SiteController->actionIndex()
+#10 /home/pmahendro/public_html/batiqa/yii/framework/web/CController.php(308): CInlineAction->runWithParams(Array)
+#11 /home/pmahendro/public_html/batiqa/yii/framework/web/CController.php(286): CController->runAction(Object(CInlineAction))
+#12 /home/pmahendro/public_html/batiqa/yii/framework/web/CController.php(265): CController->runActionWithFilters(Object(CInlineAction), Array)
+#13 /home/pmahendro/public_html/batiqa/yii/framework/web/CWebApplication.php(282): CController->run('')
+#14 /home/pmahendro/public_html/batiqa/yii/framework/web/CWebApplication.php(141): CWebApplication->runController('')
+#15 /home/pmahendro/public_html/batiqa/yii/framework/base/CApplication.php(169): CWebApplication->processRequest()
+#16 /home/pmahendro/public_html/batiqa/index.php(13): CApplication->run()
+#17 {main}
+REQUEST_URI=/batiqa/
+---
+2017/06/16 11:58:03 [error] [exception.CDbException] exception 'CDbException' with message 'CDbConnection failed to open the DB connection: SQLSTATE[28000] [1045] Access denied for user 'root'@'192.168.1.109' (using password: NO)' in /home/pmahendro/public_html/batiqa/yii/framework/db/CDbConnection.php:381
+Stack trace:
+#0 /home/pmahendro/public_html/batiqa/yii/framework/db/CDbConnection.php(330): CDbConnection->open()
+#1 /home/pmahendro/public_html/batiqa/yii/framework/db/CDbConnection.php(308): CDbConnection->setActive(true)
+#2 /home/pmahendro/public_html/batiqa/yii/framework/base/CModule.php(387): CDbConnection->init()
+#3 /home/pmahendro/public_html/batiqa/yii/framework/base/CApplication.php(438): CModule->getComponent('db')
+#4 /home/pmahendro/public_html/batiqa/yii/framework/db/ar/CActiveRecord.php(623): CApplication->getDb()
+#5 /home/pmahendro/public_html/batiqa/yii/framework/db/ar/CActiveRecord.php(2309): CActiveRecord->getDbConnection()
+#6 /home/pmahendro/public_html/batiqa/yii/framework/db/ar/CActiveRecord.php(387): CActiveRecordMetaData->__construct(Object(Member))
+#7 /home/pmahendro/public_html/batiqa/protected/models/Member.php(99): CActiveRecord::model('Member')
+#8 /home/pmahendro/public_html/batiqa/protected/controllers/SiteController.php(30): Member::model()
+#9 /home/pmahendro/public_html/batiqa/yii/framework/web/actions/CInlineAction.php(49): SiteController->actionIndex()
+#10 /home/pmahendro/public_html/batiqa/yii/framework/web/CController.php(308): CInlineAction->runWithParams(Array)
+#11 /home/pmahendro/public_html/batiqa/yii/framework/web/CController.php(286): CController->runAction(Object(CInlineAction))
+#12 /home/pmahendro/public_html/batiqa/yii/framework/web/CController.php(265): CController->runActionWithFilters(Object(CInlineAction), Array)
+#13 /home/pmahendro/public_html/batiqa/yii/framework/web/CWebApplication.php(282): CController->run('')
+#14 /home/pmahendro/public_html/batiqa/yii/framework/web/CWebApplication.php(141): CWebApplication->runController('')
+#15 /home/pmahendro/public_html/batiqa/yii/framework/base/CApplication.php(169): CWebApplication->processRequest()
+#16 /home/pmahendro/public_html/batiqa/index.php(13): CApplication->run()
+#17 {main}
+REQUEST_URI=/batiqa/
+---
+2017/06/16 11:58:21 [error] [exception.CDbException] exception 'CDbException' with message 'CDbConnection failed to open the DB connection: SQLSTATE[28000] [1045] Access denied for user 'root'@'192.168.1.109' (using password: NO)' in /home/pmahendro/public_html/batiqa/yii/framework/db/CDbConnection.php:381
+Stack trace:
+#0 /home/pmahendro/public_html/batiqa/yii/framework/db/CDbConnection.php(330): CDbConnection->open()
+#1 /home/pmahendro/public_html/batiqa/yii/framework/db/CDbConnection.php(308): CDbConnection->setActive(true)
+#2 /home/pmahendro/public_html/batiqa/yii/framework/base/CModule.php(387): CDbConnection->init()
+#3 /home/pmahendro/public_html/batiqa/yii/framework/base/CApplication.php(438): CModule->getComponent('db')
+#4 /home/pmahendro/public_html/batiqa/yii/framework/db/ar/CActiveRecord.php(623): CApplication->getDb()
+#5 /home/pmahendro/public_html/batiqa/yii/framework/db/ar/CActiveRecord.php(2309): CActiveRecord->getDbConnection()
+#6 /home/pmahendro/public_html/batiqa/yii/framework/db/ar/CActiveRecord.php(387): CActiveRecordMetaData->__construct(Object(Member))
+#7 /home/pmahendro/public_html/batiqa/protected/models/Member.php(99): CActiveRecord::model('Member')
+#8 /home/pmahendro/public_html/batiqa/protected/controllers/SiteController.php(30): Member::model()
+#9 /home/pmahendro/public_html/batiqa/yii/framework/web/actions/CInlineAction.php(49): SiteController->actionIndex()
+#10 /home/pmahendro/public_html/batiqa/yii/framework/web/CController.php(308): CInlineAction->runWithParams(Array)
+#11 /home/pmahendro/public_html/batiqa/yii/framework/web/CController.php(286): CController->runAction(Object(CInlineAction))
+#12 /home/pmahendro/public_html/batiqa/yii/framework/web/CController.php(265): CController->runActionWithFilters(Object(CInlineAction), Array)
+#13 /home/pmahendro/public_html/batiqa/yii/framework/web/CWebApplication.php(282): CController->run('')
+#14 /home/pmahendro/public_html/batiqa/yii/framework/web/CWebApplication.php(141): CWebApplication->runController('')
+#15 /home/pmahendro/public_html/batiqa/yii/framework/base/CApplication.php(169): CWebApplication->processRequest()
+#16 /home/pmahendro/public_html/batiqa/index.php(13): CApplication->run()
+#17 {main}
+REQUEST_URI=/batiqa/
+---
+2017/07/11 15:27:58 [error] [exception.CHttpException.404] exception 'CHttpException' with message 'Sistem tidak bisa menemukan action "policy" seperti yang diminta.' in /home/pmahendro/public_html/batiqa/yii/framework/web/CController.php:483
+Stack trace:
+#0 /home/pmahendro/public_html/batiqa/yii/framework/web/CController.php(270): CController->missingAction('policy')
+#1 /home/pmahendro/public_html/batiqa/yii/framework/web/CWebApplication.php(282): CController->run('policy')
+#2 /home/pmahendro/public_html/batiqa/yii/framework/web/CWebApplication.php(141): CWebApplication->runController('site/policy')
+#3 /home/pmahendro/public_html/batiqa/yii/framework/base/CApplication.php(169): CWebApplication->processRequest()
+#4 /home/pmahendro/public_html/batiqa/index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/batiqa/index.php?r=site/policy&language=id
+HTTP_REFERER=http://localhost/batiqa/index.php?r=site/location
+---
+2017/07/11 15:27:59 [error] [exception.CHttpException.404] exception 'CHttpException' with message 'Sistem tidak bisa menemukan action "terms" seperti yang diminta.' in /home/pmahendro/public_html/batiqa/yii/framework/web/CController.php:483
+Stack trace:
+#0 /home/pmahendro/public_html/batiqa/yii/framework/web/CController.php(270): CController->missingAction('terms')
+#1 /home/pmahendro/public_html/batiqa/yii/framework/web/CWebApplication.php(282): CController->run('terms')
+#2 /home/pmahendro/public_html/batiqa/yii/framework/web/CWebApplication.php(141): CWebApplication->runController('site/terms')
+#3 /home/pmahendro/public_html/batiqa/yii/framework/base/CApplication.php(169): CWebApplication->processRequest()
+#4 /home/pmahendro/public_html/batiqa/index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/batiqa/index.php?r=site/terms&language=id
+HTTP_REFERER=http://localhost/batiqa/index.php?r=site/policy&language=id
+---
+2017/07/11 15:32:49 [error] [exception.CHttpException.404] exception 'CHttpException' with message 'Sistem tidak bisa menemukan action "terms" seperti yang diminta.' in /home/pmahendro/public_html/batiqa/yii/framework/web/CController.php:483
+Stack trace:
+#0 /home/pmahendro/public_html/batiqa/yii/framework/web/CController.php(270): CController->missingAction('terms')
+#1 /home/pmahendro/public_html/batiqa/yii/framework/web/CWebApplication.php(282): CController->run('terms')
+#2 /home/pmahendro/public_html/batiqa/yii/framework/web/CWebApplication.php(141): CWebApplication->runController('site/terms')
+#3 /home/pmahendro/public_html/batiqa/yii/framework/base/CApplication.php(169): CWebApplication->processRequest()
+#4 /home/pmahendro/public_html/batiqa/index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/batiqa/index.php?r=site/terms&language=id
+HTTP_REFERER=http://localhost/batiqa/index.php?r=site/about&language=id
+---
+2017/07/11 15:32:50 [error] [exception.CHttpException.404] exception 'CHttpException' with message 'Sistem tidak bisa menemukan action "policy" seperti yang diminta.' in /home/pmahendro/public_html/batiqa/yii/framework/web/CController.php:483
+Stack trace:
+#0 /home/pmahendro/public_html/batiqa/yii/framework/web/CController.php(270): CController->missingAction('policy')
+#1 /home/pmahendro/public_html/batiqa/yii/framework/web/CWebApplication.php(282): CController->run('policy')
+#2 /home/pmahendro/public_html/batiqa/yii/framework/web/CWebApplication.php(141): CWebApplication->runController('site/policy')
+#3 /home/pmahendro/public_html/batiqa/yii/framework/base/CApplication.php(169): CWebApplication->processRequest()
+#4 /home/pmahendro/public_html/batiqa/index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/batiqa/index.php?r=site/policy&language=id
+HTTP_REFERER=http://localhost/batiqa/index.php?r=site/terms&language=id
+---

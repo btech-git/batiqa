@@ -1,0 +1,175 @@
+<?php
+/* @var $this LocationAdminController */
+/* @var $data Hotel */
+?>
+
+<div class="view">
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('code')); ?>:</b>
+	<?php echo CHtml::link(CHtml::encode($data->code), array('view', 'id'=>$data->id)); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('name')); ?>:</b>
+	<?php echo CHtml::encode($data->name); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('oepning_eng')); ?>:</b>
+	<?php echo CHtml::encode($data->opening_eng); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('area_eng')); ?>:</b>
+	<?php echo CHtml::encode($data->area_eng); ?>
+	<br />
+        
+	<?php /*
+	<b><?php echo CHtml::encode($data->getAttributeLabel('HotelURL')); ?>:</b>
+	<?php echo CHtml::encode($data->HotelURL); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('HotelImages')); ?>:</b>
+	<?php echo CHtml::encode($data->HotelImages); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('Address1')); ?>:</b>
+	<?php echo CHtml::encode($data->Address1); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('Address2')); ?>:</b>
+	<?php echo CHtml::encode($data->Address2); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('Province')); ?>:</b>
+	<?php echo CHtml::encode($data->Province); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('Tel')); ?>:</b>
+	<?php echo CHtml::encode($data->Tel); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('Fax')); ?>:</b>
+	<?php echo CHtml::encode($data->Fax); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('Price')); ?>:</b>
+	<?php echo CHtml::encode($data->Price); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('Lat')); ?>:</b>
+	<?php echo CHtml::encode($data->Lat); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('Long')); ?>:</b>
+	<?php echo CHtml::encode($data->Long); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('SuperiorRoom')); ?>:</b>
+	<?php echo CHtml::encode($data->SuperiorRoom); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('ApartmentRoom')); ?>:</b>
+	<?php echo CHtml::encode($data->ApartmentRoom); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('GuestRoom')); ?>:</b>
+	<?php echo CHtml::encode($data->GuestRoom); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('HollywoodTwin')); ?>:</b>
+	<?php echo CHtml::encode($data->HollywoodTwin); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('SuperiorKing')); ?>:</b>
+	<?php echo CHtml::encode($data->SuperiorKing); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('Apartment')); ?>:</b>
+	<?php echo CHtml::encode($data->Apartment); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('HollywoodTwinDesc')); ?>:</b>
+	<?php echo CHtml::encode($data->HollywoodTwinDesc); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('SuperiorKingDesc')); ?>:</b>
+	<?php echo CHtml::encode($data->SuperiorKingDesc); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('ApartmentDesc')); ?>:</b>
+	<?php echo CHtml::encode($data->ApartmentDesc); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('AirportName')); ?>:</b>
+	<?php echo CHtml::encode($data->AirportName); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('TrainStationName')); ?>:</b>
+	<?php echo CHtml::encode($data->TrainStationName); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('BuswayName')); ?>:</b>
+	<?php echo CHtml::encode($data->BuswayName); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('AirportDrivingDirection')); ?>:</b>
+	<?php echo CHtml::encode($data->AirportDrivingDirection); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('TrainDrivingDirection')); ?>:</b>
+	<?php echo CHtml::encode($data->TrainDrivingDirection); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('BuswayDrivingDirection')); ?>:</b>
+	<?php echo CHtml::encode($data->BuswayDrivingDirection); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('Facilities')); ?>:</b>
+	<?php echo CHtml::encode($data->Facilities); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('Description')); ?>:</b>
+	<?php echo CHtml::encode($data->Description); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('HotelGallery')); ?>:</b>
+	<?php echo CHtml::encode($data->HotelGallery); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('Breakfast')); ?>:</b>
+	<?php echo CHtml::encode($data->Breakfast); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('Reception')); ?>:</b>
+	<?php echo CHtml::encode($data->Reception); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('Wifi')); ?>:</b>
+	<?php echo CHtml::encode($data->Wifi); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('Dinning')); ?>:</b>
+	<?php echo CHtml::encode($data->Dinning); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('BusinessCenter')); ?>:</b>
+	<?php echo CHtml::encode($data->BusinessCenter); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('MeetingRoom')); ?>:</b>
+	<?php echo CHtml::encode($data->MeetingRoom); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('Bed')); ?>:</b>
+	<?php echo CHtml::encode($data->Bed); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('SwimmingPool')); ?>:</b>
+	<?php echo CHtml::encode($data->SwimmingPool); ?>
+	<br />
+
+	<b><?php echo CHtml::encode($data->getAttributeLabel('Massage')); ?>:</b>
+	<?php echo CHtml::encode($data->Massage); ?>
+	<br />
+
+	*/ ?>
+
+</div>
