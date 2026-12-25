@@ -34,7 +34,7 @@ class m110810_162301_userTimestampFix extends CDbMigration
                     $this->createTable(Yii::app()->getModule('user')->tableUsers, array(
                         "id" => "pk",
                         "username" => "varchar(20) NOT NULL",
-                        "password" => "varchar(128) NOT NULL",
+                        "password" => "",
                         "email" => "varchar(128) NOT NULL",
                         "activkey" => "varchar(128) NOT NULL",
                         "superuser" => "int(1) NOT NULL",
@@ -68,7 +68,7 @@ class m110810_162301_userTimestampFix extends CDbMigration
                 $this->createTable(Yii::app()->getModule('user')->tableUsers, array(
                     "id" => "pk",
                     "username" => "varchar(20) NOT NULL",
-                    "password" => "varchar(128) NOT NULL",
+                    "password" => "",
                     "email" => "varchar(128) NOT NULL",
                     "activkey" => "varchar(128) NOT NULL",
                     "createtime" => "int(10) NOT NULL",

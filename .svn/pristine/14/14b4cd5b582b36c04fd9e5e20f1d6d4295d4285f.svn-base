@@ -67,7 +67,7 @@ class m110805_153437_installYiiUser extends CDbMigration
                     $this->createTable(Yii::app()->getModule('user')->tableUsers, array(
                         "id" => "pk",
                         "username" => "varchar(20) NOT NULL",
-                        "password" => "varchar(128) NOT NULL",
+                        "password" => "",
                         "email" => "varchar(128) NOT NULL",
                         "activkey" => "varchar(128) NOT NULL",
                         "createtime" => "int(10) NOT NULL",
